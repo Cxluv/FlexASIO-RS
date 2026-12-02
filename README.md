@@ -4,7 +4,7 @@
   <p><strong>Driver ASIO-to-WASAPI 64-bit & Giao diện cấu hình thuần Rust cho Windows 10 21H1+ / Windows 11</strong></p>
 
   <p>
-    <a href="https://github.com/Cxluv/FlexASIO-RS/releases">
+    <a href="https://github.com/Cxluv/FlexASIO-RS/releases/tag/FlexASIO-RS">
       <img src="https://img.shields.io/github/v/release/Cxluv/FlexASIO-RS?label=Download&color=0078D6&logo=windows" alt="Release" />
     </a>
     <a href="https://github.com/Cxluv/FlexASIO-RS/actions">
