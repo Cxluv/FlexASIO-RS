@@ -3,7 +3,7 @@
   <h1>FlexASIO-RS</h1>
   <p><strong>Driver ASIO-to-WASAPI 64-bit & Giao diện cấu hình thuần Rust cho Windows 10 21H1+ / Windows 11</strong></p>
 
->
+<p>
     </a>
     <img src="https://img.shields.io/badge/Rust-2021-orange?logo=rust" alt="Rust" />
     <img src="https://img.shields.io/badge/Windows-10%2021H1%2B%20%7C%2011%20(x64)-2ea44f" alt="Windows x64" />
