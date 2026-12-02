@@ -30,7 +30,7 @@
 
 ## Tải xuống & Cài đặt
 
-1. Tải tệp **`FlexASIO-RS-Setup.exe`** tại trang [**Releases**](https://github.com/Cxluv/FlexASIO-RS/releases).
+1. Tải tệp **`FlexASIO-RS-Setup.exe`** tại trang [**Releases**](https://github.com/Cxluv/FlexASIO-RS/releases/tag/FlexASIO-RS).
 2. Chạy tệp cài đặt (tự động yêu cầu quyền Administrator và kiểm tra Windows 10 Build 19043+).
 3. Mở DAW (**Ableton Live**, **FL Studio 64-bit**, **REAPER**, **Cubase**...) → **Audio Settings** → chọn Driver Type là **ASIO** → chọn **`FlexASIO-RS`**.
 
