@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/driver", "crates/gui", "crates/setup"]
+resolver = "2"
+
+[workspace.package]
+version = "1.10.0"
+edition = "2021"
+authors = ["chowbathong"]
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

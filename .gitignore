@@ -1,0 +1,25 @@
+# Rust build outputs
+/target/
+**/*.rs.bk
+
+# Distribution & local build artifacts
+/dist/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.msi
+*.dmg
+
+# Logs & installer temp files
+*.log
+cargo_log.txt
+iscc_log.txt
+installer.iss
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
