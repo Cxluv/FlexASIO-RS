@@ -5,7 +5,7 @@
 
 <p>
     </a>
-    <img src="https://img.shields.io/badge/Rust-2021-orange?logo=rust" alt="Rust" />
+    <img src="https://img.shields.io/badge/Rust-orange?logo=rust" alt="Rust" />
     <img src="https://img.shields.io/badge/Windows-10%2021H1%2B%20%7C%2011%20(x64)-2ea44f" alt="Windows x64" />
     <a href="LICENSE">
       <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" />
